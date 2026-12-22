@@ -1,0 +1,9 @@
+n=43 max=43 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [43, 903, 11900, 99133, 387778, 177561, 0] | 1 s
+n=44 max=44 FAILS | dissociated subsets of size 1..7: [20, 657, 10675, 99711, 424208, 228042, 1] | 1 s
+n=45 max=47 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13710, 121211, 521916, 316583, 0] | 2 s
+n=45 max=51 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13716, 121588, 530198, 345716, 0] | 2 s
+n=45 max=51 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13716, 121585, 529933, 336861, 0] | 2 s
+n=45 max=53 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13719, 121776, 534356, 354289, 0] | 2 s
+n=45 max=51 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13718, 121707, 532575, 348855, 0] | 2 s
+n=45 max=51 OK: no 7-subset with distinct sums | dissociated subsets of size 1..7: [45, 990, 13717, 121633, 530400, 335004, 0] | 2 s
+all checks passed
